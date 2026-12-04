@@ -1,4 +1,5 @@
 Retail Indirect Tax Analytics Dashboard
+
 Overview
 An end-to-end data analytics project leveraging Supabase PostgreSQL, SQL, REST APIs, and Power BI to analyze retail sales and indirect tax transactions across the United States and Canada.
 
@@ -42,12 +43,7 @@ erp_purchases
 vertex_tax_results
 onesource_tax_results
 expected_test_exceptions
-Future Enhancements
-Automate sales and use tax reconciliation.
-Develop tax exception detection workflows.
-Generate jurisdiction-level tax filing workpapers.
-Integrate Alteryx for ETL automation.
-Implement automated reporting and scheduled refreshes.
+
 Project Objective
 Demonstrate cloud-based data warehousing, SQL analytics, API integration, and business intelligence capabilities through an indirect tax reporting prototype.
 
