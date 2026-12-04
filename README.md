@@ -15,7 +15,7 @@ Power BI
 CSV
 Features
 
-<img width="4032" height="348" alt="image" src="powerbi.png" />
+<img width="4032" height="1000" alt="image" src="powerbi.png" />
 
 1. Data Warehousing
 Imported synthetic ERP and tax-engine transaction data into Supabase PostgreSQL.
